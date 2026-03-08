@@ -1,0 +1,418 @@
+// ============================================
+// 花卉科普网站 - 样式重置
+// ============================================
+
+// ============================================
+// 1. 盒模型
+// ============================================
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+// ============================================
+// 2. HTML 和 Body
+// ============================================
+html {
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: $font-family;
+  font-size: $font-size-base;
+  line-height: $line-height-base;
+  color: $color-text-regular;
+  background-color: $color-bg-page;
+  min-height: 100vh;
+}
+
+// ============================================
+// 3. 标题
+// ============================================
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  padding: 0;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+h1 {
+  font-size: $font-size-3xl;
+  line-height: $line-height-tight;
+}
+
+h2 {
+  font-size: $font-size-2xl;
+  line-height: 1.33;
+}
+
+h3 {
+  font-size: $font-size-xl;
+  line-height: 1.4;
+}
+
+h4 {
+  font-size: $font-size-lg;
+  line-height: 1.44;
+}
+
+h5 {
+  font-size: $font-size-md;
+  line-height: $line-height-base;
+}
+
+h6 {
+  font-size: $font-size-base;
+  line-height: $line-height-base;
+}
+
+// ============================================
+// 4. 段落和文本
+// ============================================
+p {
+  margin: 0 0 $spacing-lg;
+}
+
+a {
+  color: $color-primary;
+  text-decoration: none;
+  transition: color $transition-fast $ease-in-out;
+  
+  &:hover {
+    color: $color-primary-light;
+  }
+  
+  &:active {
+    color: $color-primary-dark;
+  }
+}
+
+strong, b {
+  font-weight: $font-weight-semibold;
+}
+
+small {
+  font-size: $font-size-sm;
+}
+
+mark {
+  background-color: lighten($color-warning, 40%);
+  padding: 0 $spacing-xs;
+}
+
+// ============================================
+// 5. 列表
+// ============================================
+ul, ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+dl {
+  margin: 0;
+}
+
+dt {
+  font-weight: $font-weight-semibold;
+}
+
+dd {
+  margin: 0;
+}
+
+// ============================================
+// 6. 图片和媒体
+// ============================================
+img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+  border-style: none;
+}
+
+figure {
+  margin: 0;
+  padding: 0;
+}
+
+video, audio {
+  max-width: 100%;
+}
+
+// ============================================
+// 7. 表格
+// ============================================
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+}
+
+th, td {
+  padding: $spacing-md $spacing-lg;
+  text-align: left;
+  border-bottom: 1px solid $color-border;
+}
+
+th {
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  background-color: $color-bg-hover;
+}
+
+// ============================================
+// 8. 表单元素
+// ============================================
+button, input, optgroup, select, textarea {
+  margin: 0;
+  padding: 0;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  
+  &:disabled {
+    cursor: not-allowed;
+  }
+}
+
+input, textarea {
+  outline: none;
+  
+  &::placeholder {
+    color: $color-text-placeholder;
+  }
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+input[type="search"],
+input[type="tel"],
+input[type="url"],
+textarea,
+select {
+  appearance: none;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+  
+  &::-webkit-outer-spin-button,
+  &::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+}
+
+input[type="search"] {
+  &::-webkit-search-decoration,
+  &::-webkit-search-cancel-button,
+  &::-webkit-search-results-button,
+  &::-webkit-search-results-decoration {
+    -webkit-appearance: none;
+  }
+}
+
+// ============================================
+// 9. 水平线
+// ============================================
+hr {
+  margin: $spacing-xl 0;
+  padding: 0;
+  border: none;
+  border-top: 1px solid $color-border;
+}
+
+// ============================================
+// 10. 代码
+// ============================================
+code, kbd, pre, samp {
+  font-family: $font-family-mono;
+  font-size: $font-size-sm;
+}
+
+code {
+  padding: 2px $spacing-xs;
+  background-color: $color-bg-hover;
+  border-radius: $border-radius-xs;
+}
+
+pre {
+  margin: 0 0 $spacing-lg;
+  padding: $spacing-lg;
+  overflow: auto;
+  background-color: $color-bg-hover;
+  border-radius: $border-radius-sm;
+  
+  code {
+    padding: 0;
+    background-color: transparent;
+  }
+}
+
+kbd {
+  padding: 2px $spacing-xs;
+  background-color: $color-text-primary;
+  color: $color-bg-card;
+  border-radius: $border-radius-xs;
+}
+
+// ============================================
+// 11. 引用
+// ============================================
+blockquote {
+  margin: 0 0 $spacing-lg;
+  padding: $spacing-md $spacing-lg;
+  border-left: 4px solid $color-primary;
+  background-color: $color-bg-hover;
+  color: $color-text-secondary;
+  
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+// ============================================
+// 12. 隐藏元素
+// ============================================
+[hidden] {
+  display: none !important;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+// ============================================
+// 13. 焦点样式
+// ============================================
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid $color-primary;
+  outline-offset: 2px;
+}
+
+// ============================================
+// 14. 选择样式
+// ============================================
+::selection {
+  background-color: rgba($color-primary, 0.2);
+  color: $color-text-primary;
+}
+
+// ============================================
+// 15. 滚动条样式
+// ============================================
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: $color-bg-page;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: $color-border;
+  border-radius: $border-radius-full;
+  
+  &:hover {
+    background-color: darken($color-border, 10%);
+  }
+}
+
+// ============================================
+// 16. 跳过链接（无障碍）
+// ============================================
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 0;
+  z-index: $z-index-tooltip;
+  padding: $spacing-md $spacing-lg;
+  background-color: $color-primary;
+  color: $color-bg-card;
+  font-weight: $font-weight-medium;
+  text-decoration: none;
+  border-radius: 0 0 $border-radius-sm 0;
+  
+  &:focus {
+    top: 0;
+  }
+}
+
+// ============================================
+// 17. 打印样式
+// ============================================
+@media print {
+  *,
+  *::before,
+  *::after {
+    background: transparent !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  
+  a,
+  a:visited {
+    text-decoration: underline;
+  }
+  
+  a[href]::after {
+    content: " (" attr(href) ")";
+  }
+  
+  img {
+    page-break-inside: avoid;
+  }
+  
+  p,
+  h2,
+  h3 {
+    orphans: 3;
+    widows: 3;
+  }
+  
+  h2,
+  h3 {
+    page-break-after: avoid;
+  }
+}

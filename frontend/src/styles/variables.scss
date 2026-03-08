@@ -1,0 +1,419 @@
+// ============================================
+// 花卉科普网站 - CSS 变量定义
+// ============================================
+
+// ============================================
+// 1. 主色调
+// ============================================
+$color-primary: #2E7D32;
+$color-primary-light: #4CAF50;
+$color-primary-dark: #1B5E20;
+$color-primary-bg: #E8F5E9;
+
+// ============================================
+// 2. 辅助色
+// ============================================
+$color-secondary-green: #81C784;
+$color-secondary-teal: #26A69A;
+$color-secondary-brown: #8D6E63;
+
+// ============================================
+// 3. 功能色
+// ============================================
+$color-success: #4CAF50;
+$color-warning: #FF9800;
+$color-danger: #F44336;
+$color-info: #2196F3;
+
+// ============================================
+// 4. 文字颜色
+// ============================================
+$color-text-primary: #1A1A1A;
+$color-text-regular: #333333;
+$color-text-secondary: #666666;
+$color-text-placeholder: #999999;
+$color-text-disabled: #C0C4CC;
+
+// ============================================
+// 5. 边框颜色
+// ============================================
+$color-border: #E0E0E0;
+$color-border-light: #F0F0F0;
+$color-border-lighter: #F5F5F5;
+$color-border-dark: #D4D7DE;
+
+// ============================================
+// 6. 背景颜色
+// ============================================
+$color-bg-page: #F5F5F5;
+$color-bg-card: #FFFFFF;
+$color-bg-hover: #F5F7FA;
+$color-bg-active: #E8F5E9;
+
+// ============================================
+// 7. 渐变色
+// ============================================
+$gradient-primary: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+$gradient-light: linear-gradient(180deg, $color-primary-bg 0%, $color-bg-card 100%);
+$gradient-card: linear-gradient(180deg, $color-bg-card 0%, $color-bg-page 100%);
+
+// ============================================
+// 8. 字体
+// ============================================
+$font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 
+              'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', 
+              Helvetica, Arial, sans-serif;
+$font-family-mono: 'SF Mono', 'Monaco', 'Inconsolata', 'Fira Mono', 
+                   'Droid Sans Mono', 'Source Code Pro', monospace;
+
+// ============================================
+// 9. 字体大小
+// ============================================
+$font-size-xs: 12px;
+$font-size-sm: 13px;
+$font-size-base: 14px;
+$font-size-md: 16px;
+$font-size-lg: 18px;
+$font-size-xl: 20px;
+$font-size-2xl: 24px;
+$font-size-3xl: 32px;
+
+// ============================================
+// 10. 行高
+// ============================================
+$line-height-tight: 1.25;
+$line-height-base: 1.5;
+$line-height-loose: 1.75;
+
+// ============================================
+// 11. 字重
+// ============================================
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// ============================================
+// 12. 间距
+// ============================================
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 12px;
+$spacing-lg: 16px;
+$spacing-xl: 24px;
+$spacing-2xl: 32px;
+$spacing-3xl: 48px;
+$spacing-4xl: 64px;
+
+// ============================================
+// 13. 圆角
+// ============================================
+$border-radius-xs: 2px;
+$border-radius-sm: 4px;
+$border-radius-md: 8px;
+$border-radius-lg: 12px;
+$border-radius-xl: 16px;
+$border-radius-full: 9999px;
+
+// ============================================
+// 14. 阴影
+// ============================================
+$shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+$shadow-base: 0 2px 4px rgba(0, 0, 0, 0.06);
+$shadow-md: 0 2px 8px rgba(0, 0, 0, 0.08);
+$shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.12);
+$shadow-xl: 0 8px 24px rgba(0, 0, 0, 0.16);
+$shadow-card: 0 2px 12px rgba(0, 0, 0, 0.1);
+$shadow-dropdown: 0 2px 12px rgba(0, 0, 0, 0.12);
+$shadow-modal: 0 4px 24px rgba(0, 0, 0, 0.2);
+
+// ============================================
+// 15. 过渡时间
+// ============================================
+$transition-fast: 150ms;
+$transition-base: 300ms;
+$transition-slow: 500ms;
+
+// ============================================
+// 16. 缓动函数
+// ============================================
+$ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+$ease-out: cubic-bezier(0.0, 0, 0.2, 1);
+$ease-in: cubic-bezier(0.4, 0, 1, 1);
+
+// ============================================
+// 17. 断点
+// ============================================
+$breakpoint-xs: 0;
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+$breakpoint-xxl: 1400px;
+
+// ============================================
+// 18. 栅格系统
+// ============================================
+$grid-columns: 24;
+$grid-gutter-width: 24px;
+
+// ============================================
+// 19. 容器宽度
+// ============================================
+$container-max-width: 1200px;
+$container-padding: 24px;
+$container-padding-mobile: 16px;
+
+// ============================================
+// 20. 导航栏高度
+// ============================================
+$header-height: 64px;
+$header-height-mobile: 56px;
+
+// ============================================
+// 21. 侧边栏宽度
+// ============================================
+$sidebar-width: 240px;
+$sidebar-width-collapsed: 64px;
+
+// ============================================
+// 22. 页脚高度
+// ============================================
+$footer-height: 200px;
+
+// ============================================
+// 23. z-index 层级
+// ============================================
+$z-index-dropdown: 1000;
+$z-index-sticky: 1020;
+$z-index-fixed: 1030;
+$z-index-modal-backdrop: 1040;
+$z-index-modal: 1050;
+$z-index-popover: 1060;
+$z-index-tooltip: 1070;
+
+// ============================================
+// 24. 按钮尺寸
+// ============================================
+$button-height-sm: 32px;
+$button-height-base: 40px;
+$button-height-lg: 48px;
+
+$button-padding-sm: 8px 16px;
+$button-padding-base: 12px 24px;
+$button-padding-lg: 16px 32px;
+
+// ============================================
+// 25. 输入框尺寸
+// ============================================
+$input-height-sm: 32px;
+$input-height-base: 40px;
+$input-height-lg: 48px;
+
+$input-padding-sm: 4px 12px;
+$input-padding-base: 8px 16px;
+$input-padding-lg: 12px 20px;
+
+// ============================================
+// 26. 卡片
+// ============================================
+$card-padding: 20px;
+$card-border-radius: $border-radius-md;
+$card-shadow: $shadow-md;
+
+// ============================================
+// 27. 响应式混入
+// ============================================
+@mixin respond-to($breakpoint) {
+  @if $breakpoint == xs {
+    @media (min-width: $breakpoint-xs) { @content; }
+  } @else if $breakpoint == sm {
+    @media (min-width: $breakpoint-sm) { @content; }
+  } @else if $breakpoint == md {
+    @media (min-width: $breakpoint-md) { @content; }
+  } @else if $breakpoint == lg {
+    @media (min-width: $breakpoint-lg) { @content; }
+  } @else if $breakpoint == xl {
+    @media (min-width: $breakpoint-xl) { @content; }
+  } @else if $breakpoint == xxl {
+    @media (min-width: $breakpoint-xxl) { @content; }
+  }
+}
+
+@mixin respond-down($breakpoint) {
+  @if $breakpoint == sm {
+    @media (max-width: $breakpoint-sm - 1) { @content; }
+  } @else if $breakpoint == md {
+    @media (max-width: $breakpoint-md - 1) { @content; }
+  } @else if $breakpoint == lg {
+    @media (max-width: $breakpoint-lg - 1) { @content; }
+  } @else if $breakpoint == xl {
+    @media (max-width: $breakpoint-xl - 1) { @content; }
+  } @else if $breakpoint == xxl {
+    @media (max-width: $breakpoint-xxl - 1) { @content; }
+  }
+}
+
+// ============================================
+// 28. 文字截断混入
+// ============================================
+@mixin text-ellipsis($lines: 1) {
+  @if $lines == 1 {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  } @else {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: $lines;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+// ============================================
+// 29. 清除浮动混入
+// ============================================
+@mixin clearfix {
+  &::after {
+    content: '';
+    display: table;
+    clear: both;
+  }
+}
+
+// ============================================
+// 30. Flex 居中混入
+// ============================================
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+// ============================================
+// 31. 绝对定位居中混入
+// ============================================
+@mixin absolute-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+// ============================================
+// 32. 滚动条样式混入
+// ============================================
+@mixin custom-scrollbar($width: 6px, $thumb-color: $color-border, $track-color: transparent) {
+  &::-webkit-scrollbar {
+    width: $width;
+    height: $width;
+  }
+  
+  &::-webkit-scrollbar-thumb {
+    background-color: $thumb-color;
+    border-radius: $border-radius-full;
+    
+    &:hover {
+      background-color: darken($thumb-color, 10%);
+    }
+  }
+  
+  &::-webkit-scrollbar-track {
+    background-color: $track-color;
+  }
+}
+
+// ============================================
+// 33. 焦点样式混入
+// ============================================
+@mixin focus-outline {
+  outline: 2px solid $color-primary;
+  outline-offset: 2px;
+}
+
+// ============================================
+// 34. CSS 变量导出
+// ============================================
+:root {
+  /* 主色 */
+  --color-primary: #{$color-primary};
+  --color-primary-light: #{$color-primary-light};
+  --color-primary-dark: #{$color-primary-dark};
+  --color-primary-bg: #{$color-primary-bg};
+  
+  /* 功能色 */
+  --color-success: #{$color-success};
+  --color-warning: #{$color-warning};
+  --color-danger: #{$color-danger};
+  --color-info: #{$color-info};
+  
+  /* 文字色 */
+  --color-text-primary: #{$color-text-primary};
+  --color-text-regular: #{$color-text-regular};
+  --color-text-secondary: #{$color-text-secondary};
+  --color-text-placeholder: #{$color-text-placeholder};
+  
+  /* 边框色 */
+  --color-border: #{$color-border};
+  --color-border-light: #{$color-border-light};
+  
+  /* 背景色 */
+  --color-bg-page: #{$color-bg-page};
+  --color-bg-card: #{$color-bg-card};
+  
+  /* 圆角 */
+  --border-radius-xs: #{$border-radius-xs};
+  --border-radius-sm: #{$border-radius-sm};
+  --border-radius-md: #{$border-radius-md};
+  --border-radius-lg: #{$border-radius-lg};
+  --border-radius-xl: #{$border-radius-xl};
+  
+  /* 阴影 */
+  --shadow-sm: #{$shadow-sm};
+  --shadow-md: #{$shadow-md};
+  --shadow-lg: #{$shadow-lg};
+  --shadow-xl: #{$shadow-xl};
+  
+  /* 间距 */
+  --spacing-xs: #{$spacing-xs};
+  --spacing-sm: #{$spacing-sm};
+  --spacing-md: #{$spacing-md};
+  --spacing-lg: #{$spacing-lg};
+  --spacing-xl: #{$spacing-xl};
+  --spacing-2xl: #{$spacing-2xl};
+  --spacing-3xl: #{$spacing-3xl};
+  --spacing-4xl: #{$spacing-4xl};
+  
+  /* 字体大小 */
+  --font-size-xs: #{$font-size-xs};
+  --font-size-sm: #{$font-size-sm};
+  --font-size-base: #{$font-size-base};
+  --font-size-md: #{$font-size-md};
+  --font-size-lg: #{$font-size-lg};
+  --font-size-xl: #{$font-size-xl};
+  --font-size-2xl: #{$font-size-2xl};
+  --font-size-3xl: #{$font-size-3xl};
+  
+  /* 行高 */
+  --line-height: #{$line-height-base};
+  
+  /* 过渡 */
+  --transition-fast: #{$transition-fast};
+  --transition-base: #{$transition-base};
+  --transition-slow: #{$transition-slow};
+  
+  /* 导航栏高度 */
+  --header-height: #{$header-height};
+  --header-height-mobile: #{$header-height-mobile};
+  
+  /* 侧边栏宽度 */
+  --sidebar-width: #{$sidebar-width};
+  --sidebar-width-collapsed: #{$sidebar-width-collapsed};
+}

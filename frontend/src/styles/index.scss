@@ -1,0 +1,169 @@
+// ============================================
+// 花卉科普网站 - 样式入口文件
+// ============================================
+
+// 1. 变量定义（必须最先导入）
+@import './variables.scss';
+
+// 2. 样式重置
+@import './reset.scss';
+
+// 3. 公共样式
+@import './common.scss';
+
+// ============================================
+// Element Plus 主题覆盖
+// ============================================
+
+// 按钮
+.el-button--primary {
+  --el-button-bg-color: #{$color-primary};
+  --el-button-border-color: #{$color-primary};
+  --el-button-hover-bg-color: #{$color-primary-light};
+  --el-button-hover-border-color: #{$color-primary-light};
+  --el-button-active-bg-color: #{$color-primary-dark};
+  --el-button-active-border-color: #{$color-primary-dark};
+}
+
+// 输入框
+.el-input {
+  --el-input-focus-border-color: #{$color-primary};
+}
+
+// 选择器
+.el-select {
+  --el-select-input-focus-border-color: #{$color-primary};
+}
+
+// 开关
+.el-switch {
+  --el-switch-on-color: #{$color-primary};
+}
+
+// 复选框
+.el-checkbox {
+  --el-checkbox-checked-bg-color: #{$color-primary};
+  --el-checkbox-checked-input-border-color: #{$color-primary};
+}
+
+// 单选框
+.el-radio {
+  --el-radio-checked-bg-color: #{$color-primary};
+  --el-radio-checked-input-border-color: #{$color-primary};
+}
+
+// 分页
+.el-pagination {
+  --el-pagination-button-bg-color: #{$color-primary};
+  --el-pagination-hover-color: #{$color-primary};
+}
+
+// 标签页
+.el-tabs {
+  --el-tabs-active-color: #{$color-primary};
+}
+
+// 链接
+.el-link {
+  --el-link-primary-text-color: #{$color-primary};
+}
+
+// 标签
+.el-tag--primary {
+  --el-tag-bg-color: #{$color-primary-bg};
+  --el-tag-border-color: #{$color-primary-bg};
+  --el-tag-text-color: #{$color-primary};
+}
+
+// 消息提示
+.el-message--success {
+  --el-message-bg-color: #{rgba($color-success, 0.1)};
+  --el-message-border-color: #{$color-success};
+}
+
+// 对话框
+.el-dialog {
+  --el-dialog-border-radius: #{$border-radius-lg};
+}
+
+// 卡片
+.el-card {
+  --el-card-border-radius: #{$border-radius-md};
+  border: none;
+  box-shadow: #{$shadow-md};
+}
+
+// 表格
+.el-table {
+  --el-table-border-color: #{$color-border};
+  --el-table-header-bg-color: #{$color-bg-hover};
+  --el-table-row-hover-bg-color: #{$color-bg-active};
+}
+
+// 菜单
+.el-menu {
+  --el-menu-active-color: #{$color-primary};
+  --el-menu-hover-bg-color: #{$color-bg-active};
+}
+
+.el-menu-item.is-active {
+  background-color: $color-bg-active !important;
+}
+
+// ============================================
+// 全局样式覆盖
+// ============================================
+
+// 确保页面内容最小高度
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+// 图片默认样式
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+// 链接默认样式
+a {
+  color: $color-primary;
+  text-decoration: none;
+  
+  &:hover {
+    color: $color-primary-light;
+  }
+}
+
+// 滚动条样式
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: $color-bg-page;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: $color-border;
+  border-radius: $border-radius-full;
+  
+  &:hover {
+    background-color: darken($color-border, 10%);
+  }
+}
+
+// 选择文本样式
+::selection {
+  background-color: rgba($color-primary, 0.2);
+  color: $color-text-primary;
+}
+
+// 焦点样式
+:focus-visible {
+  outline: 2px solid $color-primary;
+  outline-offset: 2px;
+}
